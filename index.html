@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06251b">
+  <title>СУШКА — меню</title>
+  <style>
+    :root { color-scheme: dark; --gold:#e8bd62; --bg:#061b14; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: radial-gradient(ellipse at top, #123b2b 0, var(--bg) 58%);
+      color: #fff; font-family: Arial, sans-serif; min-height: 100vh;
+    }
+    header { text-align:center; padding: 28px 16px 18px; }
+    .brand { color:var(--gold); font-family: Georgia,serif; font-size: clamp(38px,8vw,64px); font-weight: bold; letter-spacing: 4px; }
+    header p { margin: 8px 0 18px; color:#eadfc8; }
+    .actions { display:flex; flex-wrap:wrap; justify-content:center; gap:10px; }
+    a.action {
+      display:inline-block; text-decoration:none; padding:12px 18px; border-radius:999px;
+      font-weight:700; color:#102117; background:var(--gold);
+    }
+    a.secondary { color:#f5e7c5; background:#174332; border:1px solid #b58c43; }
+    main { width:min(1100px, calc(100% - 20px)); margin:0 auto 28px; }
+    .viewer {
+      overflow:hidden; border:1px solid #b58c43; border-radius:14px;
+      background:#111; box-shadow:0 12px 40px #0008;
+    }
+    iframe { display:block; width:100%; height:min(82vh, 1100px); min-height:620px; border:0; background:#111; }
+    .hint { text-align:center; color:#d8c9a8; font-size:13px; padding:14px 8px 24px; }
+    footer { text-align:center; color:#d8c9a8; padding:0 12px 28px; font-size:14px; }
+    footer a { color:var(--gold); text-decoration:none; }
+    @media (max-width:600px) { header { padding-top:22px; } iframe { height:75vh; min-height:480px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">СУШКА</div>
+    <p>Яркий вкус · Свежие эмоции · Твоё настроение!</p>
+    <div class="actions">
+      <a class="action" href="MENU.SUSHKA.pdf" target="_blank" rel="noopener">Открыть меню PDF</a>
+      <a class="action secondary" href="MENU.SUSHKA.pdf" download>Скачать меню</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="viewer">
+      <iframe src="MENU.SUSHKA.pdf#toolbar=1&navpanes=0" title="Меню СУШКА в формате PDF">
+        Ваш браузер не поддерживает просмотр PDF.
+        <a href="MENU.SUSHKA.pdf">Откройте меню по этой ссылке.</a>
+      </iframe>
+    </div>
+    <div class="hint">Если меню не отображается внутри страницы, нажмите «Открыть меню PDF».</div>
+  </main>
+
+  <footer>
+    Связаться с нами: <a href="https://wa.me/996999076969">WhatsApp +996 999 076 969</a>
+  </footer>
+</body>
+</html>
